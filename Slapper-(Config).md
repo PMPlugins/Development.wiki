@@ -3,7 +3,7 @@ Slapper, as you know, is a very easy-to-use plugin. The only thing that may be h
 <p> 
 First, open the config you have:
 
-```php
+```yaml
 # Slapper commands:
 
 # {player} will be replace with the name of the player who hit the human NPC.
