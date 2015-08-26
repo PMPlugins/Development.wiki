@@ -5,8 +5,8 @@ The config will look like this:
 
 ```
 #Ignore me...
-sign_trigger: "worldstats"
-sign_final_change: "[WorldStatus]"
+- sign_trigger: "worldstats"
+- sign_final_change: "[WorldStatus]"
 ```
 
 The context is very clear. One is the before and one is the after. Change it to suit your needs.</BR>
