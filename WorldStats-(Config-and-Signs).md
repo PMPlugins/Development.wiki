@@ -3,6 +3,7 @@ WorldStats enables you to read amount of players in a specific world, run comman
 First, run the server once and stop it. </BR>
 The config will look like this:
 ```yaml
+#Ignore me...
 sign_trigger: "worldstats"
 sign_final_change: "[WorldStatus]"
 ```
