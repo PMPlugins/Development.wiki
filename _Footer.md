@@ -1,1 +1,1 @@
-# Copyright © 2015-2016 PMPlugins, jojoe77777 and Legoboy0215. All rights reserved.
+Copyright © 2015-2016 PMPlugins, jojoe77777 and Legoboy0215. All rights reserved.
