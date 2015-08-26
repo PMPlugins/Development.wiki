@@ -21,3 +21,25 @@ ExampleAsPlayer:
 ExampleAsConsole: 
 - me thinks {player} is cool
 ```
+<br>Seems hard, huh? <b><i>NO!</i></b><br>
+A simple example:
+    You have a Slapper named "abc". You want to run a command when you tap on it.
+Solution:
+    Just change it to this:
+```yaml
+# Slapper commands:
+
+# {player} will be replace with the name of the player who hit the human NPC.
+# You can also use "rca <player> <command>" to run the command AS the player.
+# Use "nothing" to not run any command.
+
+#FallbackCommand will be used if no command was found for the human NPC.
+
+FallbackCommand: 
+- nothing
+
+abc: 
+- rca {player} me Tapped the Slapper called 'abc'!
+```
+Sooooo simple! Found it? Just change the title to your Slapper's name and use the same<br>
+format to add commands and more Slappers. So, since you learned how to edit the config for Slapper, see you next time!
