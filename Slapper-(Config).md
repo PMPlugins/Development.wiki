@@ -41,5 +41,5 @@ FallbackCommand:
 abc: 
 - rca {player} me Tapped the Slapper called 'abc'!
 ```
-Sooooo simple! Found it? Just change the title to your Slapper's name and use the same<br>
+Sooooo simple! Found it? Just change the title to your Slapper's name and use the same</br>
 format to add commands and more Slappers. So, since you learned how to edit the config for Slapper, see you next time!
