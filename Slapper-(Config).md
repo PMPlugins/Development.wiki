@@ -6,11 +6,11 @@ First, open the config you have:
 ```yaml
 # Slapper commands:
 
-# {player} will be replace with the name of the player who hit the human NPC.
-# You can also use "rca <player> <command>" to run the command AS the player.
+# {player} will be replaced with the name of the player who hit the Slapper.
+# You can also use "rca {player} <command>" to run the command AS the player.
 # Use "nothing" to not run any command.
 
-#FallbackCommand will be used if no command was found for the human NPC.
+#FallbackCommand will be used if no command was found for the Slapper.
 
 FallbackCommand: 
 - nothing
@@ -29,8 +29,8 @@ Solution:
 ```yaml
 # Slapper commands:
 
-# {player} will be replace with the name of the player who hit the human NPC.
-# You can also use "rca <player> <command>" to run the command AS the player.
+# {player} will be replaced with the name of the player who hit the Slapper.
+# You can also use "rca {player} <command>" to run the command AS the player.
 # Use "nothing" to not run any command.
 
 #FallbackCommand will be used if no command was found for the human NPC.
