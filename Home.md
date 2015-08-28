@@ -4,3 +4,4 @@ Welcome to the plugin usage and API wiki!!!
 |:-------:|
 |<a href="https://github.com/PMPlugins/Development/wiki/Slapper-(Config)" target="_blank"><b>Slapper</b></a>|
 |<a href="https://github.com/PMPlugins/Development/wiki/WorldStats-(Config-and-Signs)" target="_blank"><b>WorldStats</b></a>|
+|<a href="https://github.com/PMPlugins/Development/wiki/SuperAPI-Usage" target="_blank"><b>SuperAPI</b></a>|
