@@ -1,6 +1,6 @@
 # What does this plugin do?
 This plugin can be used to send messages to players, without a prefix!
-## What features does it have?
+### What features does it have?
 You can use the player's name with {player}, color codes with & or §, new lines with {line}, and (EXPERIMENTAL) send a message to all players!
 ### What are the commands?
 For normal tellraw, use "/tellraw(or /traw) <player/@a> <message>".
