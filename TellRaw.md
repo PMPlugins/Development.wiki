@@ -9,3 +9,4 @@ But if you are using this, for example, with Slapper, you don't want a message s
 
 ##**THIS DOES NOT SUPPORT JSON**
 Unlike the /tellraw in MCPC, this does not support JSON code/text/whatever.
+One day it will though!
