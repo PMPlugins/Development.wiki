@@ -2,9 +2,9 @@
 Insert this in your code onEnable:
 
 ```php
-use PMPlugins\SuperAPI\SAPI as SuperAPI;
+use PMPlugins\SuperAPI\SAPI;
 
 public function onEnable(){
-    $this->sapi = SuperAPI::getInstance();
+    $this->sapi = SAPI::getInstance();
 }
 ```
