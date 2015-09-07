@@ -1,8 +1,12 @@
 #Features
-Features of this plugin:
-- list
-- coming
-- soon
+### Features of this plugin:
+- Spawn all mobs, and Humans, which are fake players
+- Run commands when you hit the entities
+- Name the entities, and have the name always show above them
+
+# Reminders
+- When making any Slapper entity, you can use {color} in the name, and it will be replaced with §.
+- In the name of a Slapper entity, you can use {line} to make a new line.
 
 # Config
 Slapper, as you know, is a very easy-to-use plugin. The only thing that may be hard for you is the config editing. By reading this, you will know how to do <b>THAT</b> in a minute!!!
