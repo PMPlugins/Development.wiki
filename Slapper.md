@@ -1,3 +1,4 @@
+#Config
 Slapper, as you know, is a very easy-to-use plugin. The only thing that may be hard for you is the config editing. By reading this, you will know how to do <b>THAT</b> in a minute!!!
 
 <p> 
@@ -42,4 +43,4 @@ abc:
 - rca {player} me Tapped the Slapper called 'abc'!
 ```
 Sooooo simple! Found it? Just change the title to your Slapper's name and use the same</br>
-format to add commands and more Slappers. So, since you learned how to edit the config for Slapper, see you next time!
+format to add commands and more Slapper entities. So, since you learned how to edit the config for Slapper, see you next time!
