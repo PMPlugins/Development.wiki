@@ -1,3 +1,8 @@
+#Features
+Features of this plugin:
+- list
+- coming
+- soon
 #Config
 Slapper, as you know, is a very easy-to-use plugin. The only thing that may be hard for you is the config editing. By reading this, you will know how to do <b>THAT</b> in a minute!!!
 
