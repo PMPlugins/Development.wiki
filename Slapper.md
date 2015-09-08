@@ -13,7 +13,8 @@ Lots
 Of
 Lines
 §aAnd
-§bColors!", in the config: ```yaml
+§bColors!", in the config: 
+```yaml
 Hello! Lots of Lines And Colors!:
 - command
 ```
