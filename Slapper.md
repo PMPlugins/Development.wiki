@@ -9,11 +9,11 @@
 - In the name of a Slapper entity, you can use {line} to make a new line.
 - For the config, new lines and colors DO NOT matter 
 (Example: Entity named 
-"§aHello!
-Lots
-Of
-Lines
-§aAnd
+"§aHello!  
+Lots  
+Of  
+Lines  
+§aAnd  
 §bColors!", in the config: 
 ```yaml
 Hello! Lots of Lines And Colors!:
