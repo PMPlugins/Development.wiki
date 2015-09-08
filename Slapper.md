@@ -4,6 +4,14 @@
 - Run commands when you hit the entities
 - Name the entities, and have the name always show above them
 
+# Commands
+- /slapper <type> [name]
+- /nothing
+- /rca <player> <command>
+
+# Permissions
+
+
 # Reminders
 - When making any Slapper entity, you can use {color} in the name, and it will be replaced with §.
 - In the name of a Slapper entity, you can use {line} to make a new line.
