@@ -10,18 +10,18 @@
 - /rca <player> <command>
 
 # Permissions
-  slapper.create:
-    description: Allow using command /slapper
-    default: op
-  slapper.nothing:
-    description: Allow doing nothing
-    default: op
-  slapper.hit:
-    description: Allow harming human NPCs
-    default: false
-  slapper.rca:
-    description: Allow running commands as other players
-    default: op
+  slapper.create:  
+    description: Allow using command /slapper  
+    default: op  
+  slapper.nothing:  
+    description: Allow doing nothing  
+    default: op  
+  slapper.hit:  
+    description: Allow harming human NPCs  
+    default: false  
+  slapper.rca  
+    description: Allow running commands as other players  
+    default: op  
 
 
 # Reminders
