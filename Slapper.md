@@ -10,19 +10,12 @@
 - /rca <player> <command>
 
 # Permissions
-  slapper.create:  
-    description: Allow using command /slapper  
-    default: op  
-  slapper.nothing:  
-    description: Allow doing nothing  
-    default: op  
-  slapper.hit:  
-    description: Allow harming human NPCs  
-    default: false  
-  slapper.rca  
-    description: Allow running commands as other players  
-    default: op  
-
+|Perm|Description|Default|
+|----|:----------:|:-------:|
+|slapper.create|Allow using /slapper|op|
+|slapper.nothing|Allow using /nothing|op|
+|slapper.hit|Allow harming NPCs|false|
+|slapper.rca|Allow using /rca|op|
 
 # Reminders
 - When making any Slapper entity, you can use {color} in the name, and it will be replaced with §.
