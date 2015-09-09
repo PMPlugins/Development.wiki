@@ -5,9 +5,9 @@
 - Name the entities, and have the name always show above them
 
 # Commands
-- /slapper <type> [name]
+- /slapper \<type\> [name]
 - /nothing
-- /rca <player> <command>
+- /rca \<player\> \<command\>
 
 # Permissions
 |Perm|Description|Default|
