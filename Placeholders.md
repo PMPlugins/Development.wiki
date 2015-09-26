@@ -3,8 +3,8 @@ This is just an API/Placeholder list for other plugins to use.
 
 
 ## API usage example from another plugin
-`
---$manager = $this->getServer()->getPluginManager();      
+`       
+$manager = $this->getServer()->getPluginManager();      
 /\* Input: "Your ip is {ip}" \*/      
 $msg = "Your ip is {ip}";        
 if(($placeholders = $manager->getPlugin("Placeholders")) !== null){      
@@ -12,4 +12,4 @@ if(($placeholders = $manager->getPlugin("Placeholders")) !== null){
     $msg = $placeholders->Placeholders($msg, $player);         
 }       
 
-`       
+`         
