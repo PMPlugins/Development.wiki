@@ -4,21 +4,21 @@ and server owners, by taking the trouble out of coding placeholders.
 Placeholders currently has over 70 pre-coded placeholders, but if that's not enough,
 you can add your own, by adding code to the placeholders.php file!
 
->Notes:
-> The placeholders are case-insensitive.
-> $gvars contains global placeholders (like server info, and top kills)
-> $svars contains personal placeholders (like IP, name, and money)
->
->
->// Example placeholders
->
->$svars["{example_placeholder}"] = "Example!";
->
->
->// You can make a placeholder out of normal text if you want
->// This will replace "this is just text" with "Another example!"
->
->$gvars["this is just text"] = "Another example!"
+>Notes:    
+> The placeholders are case-insensitive.    
+> $gvars contains global placeholders (like server info, and top kills)    
+> $svars contains personal placeholders (like IP, name, and money)    
+>    
+>    
+>// Example placeholders    
+>    
+>$svars["{example_placeholder}"] = "Example!";    
+>    
+>    
+>// You can make a placeholder out of normal text if you want    
+>// This will replace "this is just text" with "Another example!"    
+>    
+>$gvars["this is just text"] = "Another example!"    
 
 ## API usage example from another plugin
 >$manager = $this->getServer()->getPluginManager();      
