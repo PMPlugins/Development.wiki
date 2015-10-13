@@ -5,7 +5,7 @@
 - Name the entities, and have the name always show above them
 
 # Commands
-- /slapper \<type\> [name]
+- /slapper \<type/remove\> [name]
 - /nothing
 - /rca \<player\> \<command\>
 
@@ -16,6 +16,7 @@
 |slapper.nothing|Allow using /nothing|op|
 |slapper.hit|Allow harming NPCs|false|
 |slapper.rca|Allow using /rca|op|
+|slapper.remove|Allow using /slapper remove|op|
 
 # Reminders
 - When making any Slapper entity, you can use {color} in the name, and it will be replaced with §.
