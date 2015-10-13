@@ -24,6 +24,6 @@ you can add your own, by adding code to the placeholders.php file!
 >$manager = $this->getServer()->getPluginManager();      
     $msg = "Your ip is {ip}";        
     if(($placeholders = $manager->getPlugin("Placeholders")) !== null){      
-         $msg = $placeholders->Placeholders($msg, $player);     
+         $msg = $placeholders->allPlaceholders($msg, $player);     
         /\* Output: "Your ip is 192.168.0.18" (Player's IP) \*/      
 >} 
