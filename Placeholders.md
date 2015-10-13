@@ -42,12 +42,64 @@ you can add your own, by adding code to the placeholders.php file!
 
 ## Global (for everyone) placeholders
 - {difficulty}
-- {}
-- {}
-- {}
-- {}
-- {}
-- {}
+- {motd}
+- {tps}
+- {max_players}
+- {server_ip}
+- {player_count}
+- {server_port}
+- {pm_version}
+- {version}
+- {view_distance}
+- {default_gamemode}
+- {default_level}
+- {default_level_seed}
+- {server_flight}
+- {codename}
+- {api_version}
+- {line}
+- {BLACK}
+- {DARK_BLUE}
+- {DARK_GREEN}
+- {DARK_AQUA}
+- {DARK_RED}
+- {DARK_PURPLE}
+- {GOLD}
+- {GRAY}
+- {DARK_GRAY}
+- {BLUE}
+- {GREEN}
+- {AQUA}
+- {RED}
+- {LIGHT_PURPLE}
+- {YELLOW}
+- {WHITE}
+- {OBFUSCATED}
+- {BOLD}
+- {STRIKETHROUGH}
+- {UNDERLINE}
+- {ITALIC}
+- {RESET}
+- {12hour_0}
+- {24hour_0}
+- {12hour}
+- {24hour}
+- {month_number}
+- {month_number_0}
+- {month_name_short}
+- {month_name}
+- {year}
+- {year_short}
+- {minute}
+- {second}
+- {day}
+- {day_short}
+- {day_number_0}
+- {day_number}
+- {time_unix}
+
+- {kr_top_name_NUMBER}
+- {kr_top_score_NUMBER}
 
 ## API usage example from another plugin
 >$manager = $this->getServer()->getPluginManager();      
