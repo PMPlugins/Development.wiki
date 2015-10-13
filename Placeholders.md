@@ -18,7 +18,36 @@ you can add your own, by adding code to the placeholders.php file!
 >// You can make a placeholder out of normal text if you want    
 >// This will replace "this is just text" with "Another example!"    
 >    
->$gvars["this is just text"] = "Another example!"    
+>$gvars["this is just text"] = "Another example!"   
+
+# Pre-coded placeholders
+## Single (personal) placeholders
+- {x}
+- {y}
+- {z}
+- {name}
+- {displayname}
+- {gamemode}
+- {health}
+- {ip}
+- {nametag}
+- {yaw}
+- {pitch}
+- {world}
+- {world_seed}
+
+- {money}
+- {group}
+- {score}
+
+## Global (for everyone) placeholders
+- {difficulty}
+- {}
+- {}
+- {}
+- {}
+- {}
+- {}
 
 ## API usage example from another plugin
 >$manager = $this->getServer()->getPluginManager();      
