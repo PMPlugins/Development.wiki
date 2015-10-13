@@ -1,7 +1,7 @@
 # Placeholders
 What is Placeholders? Placeholders is a plugin designed to help plugin developers
 and server owners, by taking the trouble out of coding placeholders.
-Placeholders currently has over 70 pre-coded placeholders, but if that's not enough,
+Placeholders currently has over 70 pre-coded placeholders, but if that's not enough for you,
 you can add your own, by adding code to the placeholders.php file!
 
 >Notes:    
