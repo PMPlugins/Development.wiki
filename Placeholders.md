@@ -19,8 +19,8 @@ This is just an API/Placeholder list for other plugins to use.
 
 ## API usage example from another plugin
 >$manager = $this->getServer()->getPluginManager();      
-    >$msg = "Your ip is {ip}";        
-    >if(($placeholders = $manager->getPlugin("Placeholders")) !== null){      
-      >    $msg = $placeholders->Placeholders($msg, $player);     
-    >    /\* Output: "Your ip is 192.168.0.18" (Player's IP) \*/      
+    $msg = "Your ip is {ip}";        
+    if(($placeholders = $manager->getPlugin("Placeholders")) !== null){      
+         $msg = $placeholders->Placeholders($msg, $player);     
+        /\* Output: "Your ip is 192.168.0.18" (Player's IP) \*/      
 >} 
