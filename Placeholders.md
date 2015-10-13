@@ -22,42 +22,42 @@ you can add your own, by adding code to the placeholders.php file!
 
 # Pre-coded placeholders
 ## Single (personal) placeholders
-- {x}
-- {y}
-- {z}
-- {name}
-- {displayname}
-- {gamemode}
-- {health}
-- {ip}
-- {nametag}
-- {yaw}
-- {pitch}
-- {world}
-- {world_seed}
+- {x}  Player's X
+- {y}  Player's Y
+- {z}  Player's Z
+- {name}  Player's name
+- {displayname}  Player's displayname
+- {gamemode}  Player's gamemode
+- {health}  Player's health
+- {ip}  Player's IP
+- {nametag}  Player's nametag
+- {yaw}  Player's yaw
+- {pitch}  Player's pitch
+- {world}  Player's world
+- {world_seed}  Player's world's seed
 
-- {money}
-- {group}
-- {score}
+- {money}  Player's money (Economy, GoldSTD, MassiveEconomy, or PocketMoney)
+- {group}  Player's group (PurePerms)
+- {score}  Player's score (KillRate)
 
 ## Global (for everyone) placeholders
-- {difficulty}
-- {motd}
-- {tps}
-- {max_players}
-- {server_ip}
-- {player_count}
-- {server_port}
-- {pm_version}
-- {version}
-- {view_distance}
-- {default_gamemode}
-- {default_level}
-- {default_level_seed}
-- {server_flight}
-- {codename}
-- {api_version}
-- {line}
+- {difficulty}  Server's difficulty
+- {motd}  Server's MOTD
+- {tps}  Server's ticks per second
+- {max_players}  Server's max players
+- {server_ip}  Server's IP
+- {player_count}  Server's player count
+- {server_port}  Server's port
+- {pm_version}   PocketMine's version
+- {version}  Server's version
+- {view_distance}  Server's view distance
+- {default_gamemode}  Server's default gamemode
+- {default_level}  Server's default level
+- {default_level_seed}  Server's default level's seed
+- {server_flight}  Server's flight option
+- {codename}  PocketMine's codename
+- {api_version}  PocketMine's API version
+- {line}  New line
 - {BLACK}
 - {DARK_BLUE}
 - {DARK_GREEN}
@@ -80,26 +80,26 @@ you can add your own, by adding code to the placeholders.php file!
 - {UNDERLINE}
 - {ITALIC}
 - {RESET}
-- {12hour_0}
-- {24hour_0}
-- {12hour}
-- {24hour}
-- {month_number}
-- {month_number_0}
-- {month_name_short}
-- {month_name}
-- {year}
-- {year_short}
-- {minute}
-- {second}
-- {day}
-- {day_short}
-- {day_number_0}
-- {day_number}
-- {time_unix}
+- {12hour_0}  Current hour, 12 hour format, with leading zeros (Possible outcome: 02)
+- {24hour_0}  Current hour, 24 hour format, with leading zeros (Possible outcome: 02)
+- {12hour}  Current hour, 12 hour format (Possible outcome: 2)
+- {24hour}  Current hour, 24 hour format (Possible outcome: 2)
+- {month_number}  Month number (Possible outcome: 1)
+- {month_number_0}  Month number with leading zeros (Possible outcome: 01)
+- {month_name_short}  Short month name (Possible outcome: Jan)
+- {month_name}  Month name (Possible outcome: January)
+- {year} Year (Possible outcome: 2015)
+- {year_short} Short year (Possible outcome: 15)
+- {minute} Current minute (Possible outcome: 5)
+- {second} Current second (Possible outcome: 5)
+- {day} Current day name (Possible outcome: Sunday)
+- {day_short} Current short day name (Possible outcome: Sun)
+- {day_number_0} Current day number with leading zeros (Possible outcome: 02)
+- {day_number} Current day number (Possible outcome: 2)
+- {time_unix} Current unix timestamp (Possible outcome: 1444733325)
 
-- {kr_top_name_NUMBER}
-- {kr_top_score_NUMBER}
+- {kr_top_name_NUMBER} Name of player with rank NUMBER (Possible outcome: jojoe77777)
+- {kr_top_score_NUMBER} Score of player with rank NUMBER (Possible outcome: 1500)
 
 ## API usage example from another plugin
 >$manager = $this->getServer()->getPluginManager();      
